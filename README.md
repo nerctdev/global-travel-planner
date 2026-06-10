@@ -84,3 +84,6 @@ MIT
 ---
 
 Built by [nerct.dev](https://nerct.dev)
+
+**Live app:** https://nerct.dev/global-travel-planner/
+**More unique apps:** https://nerct.dev

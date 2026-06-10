@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Global Travel Planner — Plan your journey around the world. Budget estimator, timezone overlay, packing checklist, and trip timeline.">
+  <meta name="theme-color" content="#0a1628">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Global Travel Planner</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header id="app-header">
+      <div class="header-inner">
+        <div class="header-brand">
+          <span class="brand-icon" aria-hidden="true">🌍</span>
+          <h1 class="brand-title" data-i18n="app.title">Global Travel Planner</h1>
+        </div>
+        <div class="header-controls">
+          <div class="lang-wrapper">
+            <select id="lang-selector" aria-label="Language" class="lang-select"></select>
+          </div>
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" type="button">
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="main-nav" role="tablist" aria-label="Sections">
+      <button class="nav-tab active" role="tab" data-tab="planner" aria-selected="true">
+        <span class="nav-icon" aria-hidden="true">🗺️</span>
+        <span class="nav-label" data-i18n="nav.planner">Trip Planner</span>
+      </button>
+      <button class="nav-tab" role="tab" data-tab="budget" aria-selected="false">
+        <span class="nav-icon" aria-hidden="true">💰</span>
+        <span class="nav-label" data-i18n="nav.budget">Budget</span>
+      </button>
+      <button class="nav-tab" role="tab" data-tab="timezone" aria-selected="false">
+        <span class="nav-icon" aria-hidden="true">🕐</span>
+        <span class="nav-label" data-i18n="nav.timezone">Time Zones</span>
+      </button>
+      <button class="nav-tab" role="tab" data-tab="packing" aria-selected="false">
+        <span class="nav-icon" aria-hidden="true">🎒</span>
+        <span class="nav-label" data-i18n="nav.packing">Packing</span>
+      </button>
+      <button class="nav-tab" role="tab" data-tab="timeline" aria-selected="false">
+        <span class="nav-icon" aria-hidden="true">📅</span>
+        <span class="nav-label" data-i18n="nav.timeline">Timeline</span>
+      </button>
+    </nav>
+
+    <main id="main-content">
+      <!-- Sections rendered by JS -->
+    </main>
+
+    <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
